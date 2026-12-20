@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fellipe-rabelo.github.io/pousada-recanto-de-luz/sitemap.xml

@@ -1,0 +1,49 @@
+/* Pousada Recanto de Luz — tokens do sistema visual */
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:300 700;font-display:swap;src:url("../fonts/cormorant.woff2") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:300 700;font-display:swap;src:url("../fonts/cormorant-italic.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url("../fonts/manrope.woff2") format("woff2")}
+
+:root{
+  /* paleta oficial */
+  --marfim:#F7F3ED;
+  --salvia:#98A28D;
+  --musgo:#34483E;
+  --espresso:#382C28;
+  --champagne:#D4BE98;
+  --taupe:#A28E80;
+  --salvia-claro:#DCE3D6;
+  --salvia-escuro:#74836D;
+
+  /* apoio (derivados, validados para contraste) */
+  --musgo-escuro:#2A3B33;
+  --papel:#FBF8F3;
+  --texto-suave:#5B4C45;      /* 7,4:1 sobre marfim */
+  --salvia-texto:#5E6B58;     /* 5,4:1 sobre marfim, para rótulos */
+  --erro:#8A3B1E;
+
+  /* funções */
+  --color-background:var(--marfim);
+  --color-surface:var(--salvia-claro);
+  --color-primary:var(--musgo);
+  --color-text:var(--espresso);
+  --color-accent:var(--champagne);
+  --line:rgba(162,142,128,.35);
+
+  --font-heading:"Cormorant Garamond",Georgia,serif;
+  --font-body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.5rem;
+  --space-6:2rem;--space-7:3rem;--space-8:4rem;--space-9:6rem;--space-10:8rem;
+  --section:clamp(4.5rem,10vw,9rem);
+
+  --container:78rem;
+  --gutter:clamp(1.25rem,5vw,4.5rem);
+  --edge:max(var(--gutter),calc((100vw - var(--container))/2 + var(--gutter)));
+  --header-h:4.75rem;
+
+  --radius-sm:2px;--radius-md:6px;
+
+  --duration-fast:180ms;--duration-normal:320ms;--duration-slow:700ms;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  color-scheme:light;
+}
