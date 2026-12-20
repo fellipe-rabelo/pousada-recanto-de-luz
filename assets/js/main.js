@@ -78,7 +78,7 @@
   const hvBtn = $("#hero-toggle");
   const saveDataHero = navigator.connection && navigator.connection.saveData;
   if (hv && !reduced.matches && !saveDataHero) {
-    const mobile = matchMedia("(max-width: 40em)").matches;
+    const mobile = matchMedia("(max-width: 40em), (orientation: portrait) and (max-width: 64em)").matches;
     hv.src = mobile ? hv.dataset.srcMobile : hv.dataset.srcDesktop;
     let heroPaused = false;
     const setHeroBtn = (playing) => {
@@ -98,6 +98,18 @@
         else if (!en.isIntersecting && !hv.paused) hv.pause();
       }, { threshold: 0.2 }).observe(hv.closest(".hero"));
     } else startHero();
+  }
+
+  /* ---------- vídeos de ambiente (carregam perto da tela, pausam fora dela) ---------- */
+  const ambient = $$("video[data-src]");
+  if (ambient.length && !reduced.matches && !saveDataHero && "IntersectionObserver" in window) {
+    const aio = new IntersectionObserver((entries) => entries.forEach(({ target: v, isIntersecting }) => {
+      if (isIntersecting) {
+        if (!v.src) { v.src = v.dataset.src; v.addEventListener("playing", () => v.classList.add("is-playing"), { once: true }); }
+        v.play().catch(() => {});
+      } else if (!v.paused) v.pause();
+    }), { rootMargin: "200px 0px", threshold: 0.05 });
+    ambient.forEach((v) => aio.observe(v));
   }
 
   /* ---------- vídeo ---------- */
