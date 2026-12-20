@@ -106,7 +106,7 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-media">
       <picture>
-        <source media="(max-width: 40em)" srcset="assets/images/abertura-poster-mobile.webp">
+        <source media="(max-width: 40em), (orientation: portrait) and (max-width: 64em)" srcset="assets/images/abertura-poster-mobile.webp">
         <img class="hero-poster" src="assets/images/abertura-poster.webp" width="1024" height="576" alt="" fetchpriority="high">
       </picture>
       <video id="hero-video" class="hero-video" muted loop playsinline preload="none" aria-hidden="true" data-src-desktop="assets/video/abertura-960.mp4" data-src-mobile="assets/video/abertura-mobile.mp4"></video>
@@ -178,7 +178,8 @@
 
   <section class="jardim" aria-labelledby="jardim-title">
     <figure class="jardim-photo reveal">
-      <img src="assets/images/jardim-portal-700.webp" srcset="assets/images/jardim-portal-700.webp 700w, assets/images/jardim-portal.webp 1200w" sizes="(max-width: 52em) 100vw, 44vw" width="1200" height="1600" alt="Gramado do jardim com plantas tropicais, caminho de pedra e um pórtico de concreto ao fundo" loading="lazy" decoding="async">
+      <img class="jardim-cristo" src="assets/images/jardim-cristo-poster.webp" width="576" height="720" alt="Imagem do Cristo Redentor sobre base de pedra, no gramado do jardim, vista do alto" loading="lazy" decoding="async">
+      <video class="jardim-video" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/video/jardim-cristo.mp4"></video>
     </figure>
     <div class="jardim-body reveal">
       <p class="kicker">O jardim</p>
