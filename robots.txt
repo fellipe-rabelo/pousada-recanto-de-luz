@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pousadarecantodeluz.netlify.app/sitemap.xml
+Sitemap: https://recantodeluz.netlify.app/sitemap.xml

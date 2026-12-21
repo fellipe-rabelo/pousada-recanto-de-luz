@@ -302,3 +302,5 @@ p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+@media (max-width:23em){.hero .link-arrow{gap:.4rem}.hero .link-arrow::after{width:1rem}}
+@media (max-width:21em){.hero .link-arrow::after{display:none}}
