@@ -1,5 +1,5 @@
 /*
- * Dados de contato da pousada. Preencha SOMENTE com informações confirmadas.
+ * Dados de contato da Casa Boutique. Preencha SOMENTE com informações confirmadas.
  * Campos vazios ficam ocultos no site.
  *
  * whatsapp: apenas dígitos, com código do país e DDD.

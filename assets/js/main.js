@@ -304,7 +304,7 @@
       $("#status").textContent = "Revise a mensagem e toque em Enviar pelo WhatsApp. Nada é enviado automaticamente.";
     } else {
       send.hidden = true;
-      $("#status").textContent = "Copie a mensagem e envie pelo canal de contato da pousada.";
+      $("#status").textContent = "Copie a mensagem e envie pelo canal de contato da Casa Boutique.";
     }
   });
 
