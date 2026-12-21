@@ -1,4 +1,4 @@
-# Pousada Recanto de Luz — site
+# Recanto de Luz — site
 
 Site estático (HTML, CSS e JavaScript puros), pronto para GitHub Pages. Sem build e sem dependências.
 

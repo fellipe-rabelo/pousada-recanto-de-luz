@@ -229,17 +229,17 @@
   };
   if (CFG.endereco) addContact(CFG.endereco);
   if (/^https:\/\//.test(CFG.mapa || "")) addContact("Como chegar", CFG.mapa);
-  if (hasPhone) addContact("WhatsApp " + (CFG.whatsappExibicao || ""), waLink("Olá! Vim pelo site da Pousada Recanto de Luz."));
+  if (hasPhone) addContact("WhatsApp " + (CFG.whatsappExibicao || ""), waLink("Olá! Vim pelo site do Recanto de Luz."));
   if (/^https:\/\//.test(CFG.instagram || "")) addContact("Instagram", CFG.instagram);
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(CFG.email || "")) addContact(CFG.email, "mailto:" + CFG.email);
 
   const hdrWa = $("#hdr-wa");
-  if (hasPhone) { hdrWa.href = waLink("Olá! Vim pelo site da Pousada Recanto de Luz."); hdrWa.target = "_blank"; hdrWa.rel = "noopener"; }
+  if (hasPhone) { hdrWa.href = waLink("Olá! Vim pelo site do Recanto de Luz."); hdrWa.target = "_blank"; hdrWa.rel = "noopener"; }
   else hdrWa.remove();
   const waFloat = $("#wa-float");
   if (hasPhone) {
     waFloat.hidden = false;
-    waFloat.href = waLink("Olá! Vim pelo site da Pousada Recanto de Luz.");
+    waFloat.href = waLink("Olá! Vim pelo site do Recanto de Luz.");
     const hero = $(".hero");
     const form = $("#consulta");
     let pastHero = false, atForm = false;
